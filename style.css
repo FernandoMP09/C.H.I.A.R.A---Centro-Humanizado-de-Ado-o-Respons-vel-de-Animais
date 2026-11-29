@@ -224,6 +224,66 @@ h6 {
     margin-top: 15px;
 }
 
+
+/* RESPONSIVIDADE - TABLETS */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .beneficios {
+        padding: 50px 3%;
+        gap: 15px;
+    }
+
+    .cartoes {
+        width: 33.33%;
+        padding: 20px;
+        border-radius: 25px;
+    }
+
+    .cartoes h3 {
+        font-size: 17px;
+    }
+
+    .cartoes p {
+        font-size: 14px;
+    }
+
+    .cartoes img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* RESPONSIVIDADE - CELULARES */
+@media (max-width: 600px) {
+    .beneficios {
+        flex-direction: column;
+        align-items: center;
+        padding: 35px 20px;
+        gap: 20px;
+        margin-top: 40px;
+    }
+
+    .cartoes {
+        width: 100%;
+        min-height: auto;
+        padding: 25px;
+        border-radius: 25px;
+    }
+
+    .cartoes h3 {
+        font-size: 18px;
+    }
+
+    .cartoes p {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .cartoes img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
 .sobre {
     width: 100%;
     height: 300px;
@@ -269,6 +329,81 @@ h6 {
 .cardsobre p {
     margin: 15px;
     margin-top: 0px;
+}
+
+
+/* RESPONSIVIDADE - TABLETS */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .sobre {
+        height: auto;
+        padding: 50px 4%;
+        gap: 20px;
+    }
+
+    .esqsobre,
+    .dirsobre {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .dirsobre {
+        gap: 10px;
+    }
+
+    .cardsobre {
+        flex: 1;
+        min-width: 0;
+        margin: 5px;
+        border-radius: 25px;
+    }
+
+    .cardsobre h3 {
+        font-size: 15px;
+    }
+
+    .cardsobre p {
+        font-size: 13px;
+    }
+}
+
+/* RESPONSIVIDADE - CELULARES */
+@media (max-width: 600px) {
+    .sobre {
+        width: 100%;
+        height: auto;
+        padding: 35px 20px;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .esqsobre {
+        width: 100%;
+    }
+
+    .dirsobre {
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cardsobre {
+        width: 100%;
+        min-height: 130px;
+        margin: 0;
+        padding: 15px;
+        box-sizing: border-box;
+        border-radius: 25px;
+    }
+
+    .cardsobre h3 {
+        font-size: 17px;
+        margin: 10px;
+    }
+
+    .cardsobre p {
+        font-size: 14px;
+        margin: 10px;
+    }
 }
 
 .comofunc {
@@ -333,6 +468,67 @@ h6 {
     font-size: 14px;
     line-height: 1.4;
     margin: 0;
+}
+
+
+/* RESPONSIVIDADE - TABLETS */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .comofunc {
+        height: auto;
+        padding: 35px 20px;
+    }
+
+    .txtcomo {
+        margin-left: 15px;
+        margin-top: 0;
+    }
+
+    .cardscomo {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 30px 10px;
+        margin-top: 15px;
+    }
+
+    .cardcomo {
+        width: calc(50% - 20px);
+        min-height: 210px;
+    }
+}
+
+/* RESPONSIVIDADE - CELULARES */
+@media (max-width: 600px) {
+    .comofunc {
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .txtcomo {
+        margin: 0;
+    }
+
+    .cardscomo {
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 0;
+        margin-top: 10px;
+    }
+
+    .cardcomo {
+        width: 100%;
+        min-height: 190px;
+        padding: 25px 20px;
+    }
+
+    .cardcomo h2 {
+        font-size: 16px;
+    }
+
+    .cardcomo p {
+        font-size: 14px;
+    }
 }
 
 .espera {
@@ -406,6 +602,96 @@ h6 {
     cursor: pointer;
 }
 
+
+/* RESPONSIVIDADE - TABLETS */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .espera {
+        height: auto;
+        padding: 35px 25px;
+    }
+
+    .cabecalhoespera {
+        gap: 15px;
+    }
+
+    .txtespera {
+        margin: 30px 0 0 15px;
+    }
+
+    .cardsespera {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 25px;
+        margin-top: 25px;
+    }
+
+    .cardespera {
+        width: calc(50% - 15px);
+        max-width: 320px;
+        height: 370px;
+        min-height: 0;
+    }
+
+    .btnscardespera {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+/* RESPONSIVIDADE - CELULARES */
+@media (max-width: 600px) {
+    .espera {
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .cabecalhoespera {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .cabecalhoespera a {
+        font-size: 13px;
+    }
+
+    .txtespera {
+        margin: 25px 0 0;
+    }
+
+    .cardsespera {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin-top: 25px;
+    }
+
+    .cardespera {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        min-height: 0;
+        padding-bottom: 15px;
+    }
+
+    .cardespera img {
+        width: 100%;
+        height: 190px;
+    }
+
+    .btnscardespera {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 0 12px;
+    }
+
+    .btnscardespera button {
+        max-width: 100%;
+        font-size: 12px;
+    }
+}
+
 .verperfil {
     flex: 1;
     background-color: #FFFFFF;
@@ -475,7 +761,64 @@ h6 {
     color: #657586;
 }
 
+
+/* RESPONSIVIDADE - TABLETS */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .rodape {
+        height: auto;
+        padding: 30px 15px;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    .rodape div {
+        margin: 20px;
+    }
+}
+
+/* RESPONSIVIDADE - CELULARES */
+@media (max-width: 600px) {
+    .rodape {
+        height: auto;
+        padding: 30px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .rodape div {
+        margin: 15px 0;
+        width: 100%;
+    }
+
+    .rodape img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .rodape h1 {
+        font-size: 14px;
+    }
+
+    .rodape p {
+        font-size: 13px;
+    }
+
+    .chiara {
+        font-size: 18px;
+    }
+
+    .baixorodape {
+        padding: 15px 12px;
+    }
+
+    .baixorodape p {
+        font-size: 10px;
+        line-height: 1.6;
+    }
+}
+
 /* Entrar.html*/
+
 .txtentrar {
     display: flex;
     align-items: center;
@@ -637,6 +980,100 @@ h6 {
 .ultima-linha-login a {
     text-decoration: none;
     color: #737C83;
+}
+
+
+/* RESPONSIVIDADE - ENTRAR.HTML */
+
+/* TABLETS */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .txtentrar {
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .cardsentrar {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .cardentrar {
+        width: calc(50% - 10px);
+        max-width: 385px;
+        height: auto;
+        min-height: 226px;
+        box-sizing: border-box;
+    }
+
+    .txtbxentrar {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 45px 20px 70px;
+        text-align: center;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+    .txtentrar {
+        padding: 0 20px;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .txtentrar h1 {
+        font-size: 24px;
+    }
+
+    .txtentrar p {
+        font-size: 14px;
+    }
+
+    .cardsentrar {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin-top: 30px;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .cardentrar {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        min-height: 226px;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    .cardentrar img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .cardentrar h1 {
+        font-size: 20px;
+    }
+
+    .cardentrar p {
+        font-size: 14px;
+    }
+
+    .txtbxentrar {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin: 35px 20px 60px;
+        text-align: center;
+    }
+
+    .txtbxentrar p,
+    .txtbxentrar a {
+        font-size: 14px;
+    }
 }
 
 .txtcadastro-adotante {
@@ -1598,9 +2035,11 @@ td {
 .orientacoes-observacoes label {
     font-size: medium;
 }
-.cabecalho-perfil-instituicao{
+
+.cabecalho-perfil-instituicao {
     margin-left: 13%;
 }
+
 .card1-perfil-instituicao {
     display: flex;
     flex-direction: row;
@@ -1734,15 +2173,18 @@ td {
 .animais-disponiveis-inicio .cardsespera {
     margin-left: 0;
 }
-.cards-animais-disponiveis{
+
+.cards-animais-disponiveis {
     display: flex;
     gap: 5%;
     margin-top: 2%;
     width: 80%;
 }
-.solicitacoes-inicio{
+
+.solicitacoes-inicio {
     width: 95%;
 }
+
 .cabecalho-solicitacoes-inicio {
     margin-top: 6%;
 }
@@ -2202,6 +2644,7 @@ td {
     height: 170px;
     padding: 3%;
 }
+
 .linha-historico-acompanhamento {
     display: flex;
     justify-content: space-between;
@@ -2209,15 +2652,18 @@ td {
     margin-bottom: 3%;
     border-bottom: 1px solid #ddd;
 }
+
 .historico-acompanhamento h1 {
     font-size: x-large;
     color: #000000bd;
 }
+
 .btn-voltar-pos-adocao {
     width: 30%;
     margin-top: 3%;
     margin-left: 65%;
 }
+
 .proximos-compromissos {
     background-color: #FFFFFF;
     width: 80%;
@@ -2226,6 +2672,7 @@ td {
     margin-top: 5%;
     border-radius: 35px;
 }
+
 .card-proximos-compromissos {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
     display: flex;
@@ -2235,11 +2682,13 @@ td {
     border-radius: 35px;
     align-items: center;
 }
+
 .dir-proximos-compromissos {
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .dir-proximos-compromissos h6 {
     background-color: rgba(179, 179, 255, 0.699);
     height: 50px;
@@ -2249,10 +2698,12 @@ td {
     align-items: center;
     justify-content: center;
 }
+
 .dir-proximos-compromissos h5 {
     color: #6b6a6ab6;
 
 }
+
 .dir2-proximos-compromissos {
     display: flex;
     justify-content: center;
@@ -2261,11 +2712,13 @@ td {
     margin-left: 10%;
     width: 230px;
 }
+
 .esq-proximos-compromissos {
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .alerta-saude {
     background-color: rgba(255, 226, 171, 0.938);
     width: 80%;
@@ -2276,9 +2729,11 @@ td {
     align-items: center;
     padding-left: 3%;
 }
+
 .alerta-saude p {
     color: rgba(255, 179, 39, 0.89);
 }
+
 .adicionar-registro {
     background-color: #FFFFFF;
     display: flex;
@@ -2290,21 +2745,25 @@ td {
     gap: 8%;
     padding: 2%;
 }
-.adicionar-registro h1{
+
+.adicionar-registro h1 {
     font-size: larger;
     color: #000000ab;
     margin-bottom: 1%;
 }
+
 .forms-adicionar-registro {
     display: flex;
     gap: 3%;
 }
-.adicionar-registro a{
+
+.adicionar-registro a {
     width: 21%;
     margin-top: 1%;
     margin-left: 0%;
 }
-.caderneta-do-pet{
+
+.caderneta-do-pet {
     background-color: #FFFFFF;
     border-radius: 35px;
     margin-top: 5%;
@@ -2315,23 +2774,28 @@ td {
     gap: 7%;
     padding: 3%;
 }
-.caderneta-do-pet h1{
+
+.caderneta-do-pet h1 {
     font-size: larger;
     color: #000000bb;
 }
-.linha-caderneta-pet{
+
+.linha-caderneta-pet {
     border-bottom: 1px solid #ddd;
     display: flex;
-    justify-content: space-between; 
+    justify-content: space-between;
 }
-.linha-caderneta-pet h1{
+
+.linha-caderneta-pet h1 {
     font-size: medium;
 }
-.linha-caderneta-pet p{
+
+.linha-caderneta-pet p {
     font-size: small;
     margin-bottom: 3%;
 }
-.linha-caderneta-pet h2{
+
+.linha-caderneta-pet h2 {
     font-size: small;
     background-color: rgba(253, 203, 110, 0.911);
     border-radius: 35px;
@@ -2342,23 +2806,27 @@ td {
     justify-content: center;
     color: #5a5959b6;
 }
-.subtitulo-orientacoes{
+
+.subtitulo-orientacoes {
     margin-top: 4%;
     margin-bottom: 2%;
 }
-.subtitulo-orientacoes h1{
+
+.subtitulo-orientacoes h1 {
     font-size: larger;
     color: #000000bb;
 }
-.cards-cuidados-dia{
+
+.cards-cuidados-dia {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 5%;
     width: 90%;
 }
-.card-cuidados-dia{
+
+.card-cuidados-dia {
     background-color: #FFFFFF;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);   
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
     width: 90%;
     height: 150px;
     border-radius: 35px;
@@ -2367,27 +2835,33 @@ td {
     align-items: center;
     justify-content: center;
 }
-.card-cuidados-dia h1{
+
+.card-cuidados-dia h1 {
     font-size: medium;
 }
-.card-cuidados-dia p{
+
+.card-cuidados-dia p {
     font-size: medium;
     margin-left: 5%;
     margin-top: 2%;
 }
-.alertas-preventivos{
+
+.alertas-preventivos {
     margin-top: 10%;
 }
-.alertas-preventivos h1{
+
+.alertas-preventivos h1 {
     font-size: larger;
     color: #000000bb;
 }
-.cards-alertas-preventivos{
+
+.cards-alertas-preventivos {
     display: flex;
     margin-top: 2%;
     gap: 3%;
 }
-.card-alertas-preventivos{
+
+.card-alertas-preventivos {
     background-color: #FFFFFF;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
     border-radius: 35px;
@@ -2400,7 +2874,8 @@ td {
     justify-content: center;
     padding: 1%;
 }
-.card-alertas-preventivos h1{
+
+.card-alertas-preventivos h1 {
     background-color: rgba(255, 226, 171, 0.938);
     border-radius: 35px;
     width: 13%;
@@ -2411,13 +2886,16 @@ td {
     padding-bottom: 1%;
     margin: 2%;
 }
-.card-alertas-preventivos h2{
+
+.card-alertas-preventivos h2 {
     font-size: large;
 }
-.cabecalho-notificacoes-adotante{
+
+.cabecalho-notificacoes-adotante {
     display: flex;
     margin-bottom: 4%;
 }
+
 .cabecalho-notificacoes-adotante h2 {
     color: #4B89AD;
     font-size: small;
@@ -2426,12 +2904,14 @@ td {
 .cabecalho-notificacoes-adotante h1 {
     margin-bottom: 1%;
 }
-.cabecalho-notificacoes-adotante a{
+
+.cabecalho-notificacoes-adotante a {
     height: 10%;
     margin-top: 3%;
     margin-left: 30%;
 }
-.card-notificacoes-adotante{
+
+.card-notificacoes-adotante {
     background-color: #FFFFFF;
     height: 100px;
     width: 80%;
@@ -2442,7 +2922,8 @@ td {
     margin-top: 2%;
     padding: 2%;
 }
-.linha-1-notificacao{
+
+.linha-1-notificacao {
     display: flex;
     align-items: center;
     margin-top: 3%;
@@ -2450,10 +2931,12 @@ td {
     width: 110%;
     margin-bottom: 1%;
 }
-.linha-1-notificacao h1{
+
+.linha-1-notificacao h1 {
     font-size: medium;
 }
-.linha-1-notificacao h2{
+
+.linha-1-notificacao h2 {
     font-size: small;
     background-color: rgba(253, 203, 110, 0.911);
     border-radius: 35px;
@@ -2464,42 +2947,47 @@ td {
     justify-content: center;
     color: #5a5959b6;
 }
+
 .bolinha {
     width: 12px;
     height: 12px;
     background-color: #d58b7b;
     border-radius: 50%;
 }
-.linha-2-notificacao{
+
+.linha-2-notificacao {
     margin-bottom: 1%;
 }
-.card-form-meu-perfil{
+
+.card-form-meu-perfil {
     background-color: #FFFFFF;
     width: 80%;
     border-radius: 35px;
     margin-top: 5%;
     height: 370px;
 }
-.grid-meu-perfil{
+
+.grid-meu-perfil {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10%;
     padding: 3%;
     justify-content: center;
 }
-.card-form-meu-perfil .campo{
+
+.card-form-meu-perfil .campo {
     padding: 3%;
 }
-.txt-baixo-meu-perfil{
+
+.txt-baixo-meu-perfil {
     margin-top: 5%;
     width: 80%;
 }
-.suas-recompensas{
-    background: linear-gradient(
-         120deg,
-        #fff1f1,
-        #ffd6d6
-    );
+
+.suas-recompensas {
+    background: linear-gradient(120deg,
+            #fff1f1,
+            #ffd6d6);
     width: 80%;
     height: 250px;
     margin-top: 70px;
@@ -2507,24 +2995,29 @@ td {
     border-radius: 15px;
     padding: 25px;
 }
-.sup-suas-recompensas{
+
+.sup-suas-recompensas {
     display: flex;
-}   
-.esq-suas-recompensas h1{
+}
+
+.esq-suas-recompensas h1 {
     font-size: larger;
 }
-.esq-suas-recompensas h6{ 
+
+.esq-suas-recompensas h6 {
     color: #4B89AD;
     font-size: small;
 }
-.esq-suas-recompensas{
+
+.esq-suas-recompensas {
     display: flex;
     gap: 10%;
     justify-content: center;
     flex-direction: column;
     flex-grow: 1;
 }
-.dir-suas-recompensas{
+
+.dir-suas-recompensas {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2534,27 +3027,33 @@ td {
     height: 80px;
     margin: 1%;
 }
-.dir-suas-recompensas img{
+
+.dir-suas-recompensas img {
     height: 80px;
     width: 80px;
 }
-.suas-recompensas .barra-progresso{
+
+.suas-recompensas .barra-progresso {
     margin-top: 4%;
 }
-.cuidando-pet{
+
+.cuidando-pet {
     margin-top: 5%;
 }
-.cabecalho-cuidando h1{
+
+.cabecalho-cuidando h1 {
     color: #303030e0;
     font-size: 23px;
     margin-bottom: 0.5%;
 }
-.cards-cuidando{
+
+.cards-cuidando {
     margin-top: 3%;
     display: flex;
     gap: 3%;
 }
-.card-cuidando{
+
+.card-cuidando {
     width: 30%;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
     border-radius: 35px;
@@ -2565,23 +3064,27 @@ td {
     flex-direction: column;
     gap: 15%;
 }
-.card-cuidando h6{
+
+.card-cuidando h6 {
     font-size: medium;
     color: #303030e0;
 }
-.card-cuidando a{
+
+.card-cuidando a {
     display: flex;
     align-items: center;
     justify-content: center;
     margin-bottom: 5%;
     width: 70%;
 }
-.linha-1-cuidando{
+
+.linha-1-cuidando {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
-.linha-1-cuidando p{
+
+.linha-1-cuidando p {
     font-size: 14px;
     border-radius: 35px;
     background-color: #f5c866c7;
@@ -2592,8 +3095,9 @@ td {
     justify-content: center;
     align-items: center;
 }
-.linha-1-cuidando h1{
-    font-size:larger;
+
+.linha-1-cuidando h1 {
+    font-size: larger;
     background-color: #7eebf356;
     border-radius: 100%;
     height: 45px;
@@ -2602,14 +3106,17 @@ td {
     align-items: center;
     justify-content: center;
 }
-.parceiros-chiara{
+
+.parceiros-chiara {
     margin-top: 3%;
 }
-.cards-parceiros{
+
+.cards-parceiros {
     display: flex;
     gap: 5%;
 }
-.card-parceiro{
+
+.card-parceiro {
     background-color: #FFFFFF;
     border-radius: 35px;
     width: 25%;
@@ -2619,9 +3126,10 @@ td {
     flex-direction: column;
     gap: 7%;
     margin-top: 3%;
-    border: 2px solid rgba(148, 219, 40, 0.39) ;
+    border: 2px solid rgba(148, 219, 40, 0.39);
 }
-.card-parceiro h1{
+
+.card-parceiro h1 {
     font-size: medium;
     color: #446B50;
     background-color: #CAE7D1;
@@ -2633,36 +3141,44 @@ td {
     align-items: center;
     justify-content: center;
 }
-.linha-2-parceiros{
+
+.linha-2-parceiros {
     display: flex;
     gap: 10%;
 }
-.linha-2-parceiros h6{
+
+.linha-2-parceiros h6 {
     font-size: medium;
     color: #303030e0;
 }
-.linha-2-parceiros h3{
+
+.linha-2-parceiros h3 {
     font-size: xx-large;
 }
-.card-parceiro h2{
+
+.card-parceiro h2 {
     font-size: small;
     color: #ffa826;
     font-weight: 900;
 }
-.card-parceiro a{
+
+.card-parceiro a {
     width: 100%;
     margin-left: -3%;
     display: flex;
     justify-content: center;
 }
-.troque-pontos{
+
+.troque-pontos {
     margin-top: 3%;
 }
-.cards-troque-pontos{
+
+.cards-troque-pontos {
     display: flex;
     gap: 5%;
 }
-.card-troque-pontos{
+
+.card-troque-pontos {
     width: 13%;
     height: 300px;
     display: flex;
@@ -2675,7 +3191,8 @@ td {
     justify-content: center;
     align-items: center;
 }
-.fundo-icone-troque{
+
+.fundo-icone-troque {
     width: 80%;
     height: 150px;
     background-color: antiquewhite;
@@ -2684,20 +3201,25 @@ td {
     align-items: center;
     border-radius: 35px;
 }
-.fundo-icone-troque p{
+
+.fundo-icone-troque p {
     font-size: 400%;
 }
-.cards-troque-pontos h1{
+
+.cards-troque-pontos h1 {
     font-size: large;
 }
-.cards-troque-pontos p{
+
+.cards-troque-pontos p {
     color: #ffa826;
     font-weight: 900;
 }
-.cards-troque-pontos a{
+
+.cards-troque-pontos a {
     margin-left: 0;
 }
-.meu-historico{
+
+.meu-historico {
     background-color: #FFFFFF;
     width: 80%;
     margin-top: 3%;
@@ -2705,21 +3227,25 @@ td {
     padding: 3%;
     border-radius: 35px;
 }
-.meu-historico h1{
+
+.meu-historico h1 {
     font-size: larger;
     font-weight: 900;
     color: #ff8989;
 }
-.linhas-meu-historico{
+
+.linhas-meu-historico {
     display: flex;
     gap: 1%;
     margin-top: 3%;
     border-bottom: 1px solid #ddd;
 }
-.linhas-meu-historico h2{
+
+.linhas-meu-historico h2 {
     margin-left: 70%;
 }
-.linhas-meu-historico h6{
+
+.linhas-meu-historico h6 {
     margin-bottom: 10%;
 }
 
@@ -2732,9 +3258,11 @@ td {
     align-items: center;
     z-index: 9999;
 }
+
 .popup-sucesso[hidden] {
     display: none;
 }
+
 .popup-conteudo {
     background: white;
     width: 90%;
@@ -2780,4 +3308,873 @@ td {
 
 #fechar-popup:hover {
     background: #1d4f83;
+}
+
+
+/* =================================
+   RESPONSIVIDADE - TABLETS
+================================= */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    /* Cabeçalho */
+    .cabecalho .container {
+        padding: 0 20px;
+    }
+
+    /* Apresentação principal */
+    body>.container {
+        width: 95%;
+        height: auto;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .colouna-esquerda,
+    .lado-direito {
+        width: 50%;
+        min-width: 0;
+    }
+
+    .tit1 {
+        font-size: 30px;
+    }
+
+    .txtspg1 {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .imgpg1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+/* =================================
+   RESPONSIVIDADE - CELULARES
+================================= */
+
+@media (max-width: 600px) {
+
+    /* Cabeçalho */
+    .cabecalho {
+        height: 65px;
+        margin-bottom: 20px;
+    }
+
+    .cabecalho .container {
+        padding: 0 12px;
+        justify-content: space-between;
+    }
+
+    .logo {
+        gap: 5px;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo span {
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    .nav {
+        margin-left: 0;
+    }
+
+    .nav a {
+        font-size: 11px;
+    }
+
+    .cabecalho .btn-azul {
+        margin-left: 5px;
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+    /* Apresentação principal */
+    body>.container {
+        width: 100%;
+        height: auto;
+        padding: 15px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .colouna-esquerda,
+    .lado-direito {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .iniciativa-fundo {
+        width: 150px;
+    }
+
+    .tit1 {
+        font-size: 27px;
+        padding: 15px 0;
+    }
+
+    .txtspg1 {
+        width: 100%;
+        font-size: 15px;
+        padding: 10px 0 20px;
+    }
+
+    .colouna-esquerda .btn-azul,
+    .colouna-esquerda .btn-branco {
+        display: inline-block;
+        margin: 5px 5px 5px 0;
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .imgpg1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 20px;
+    }
+}
+
+
+/* CORREÇÃO - ENTRAR.HTML NO CELULAR */
+@media screen and (max-width: 600px) {
+    .cardsentrar {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .cardsentrar .cardentrar {
+        display: block;
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        min-height: 226px;
+        flex: none;
+        box-sizing: border-box;
+    }
+
+    .txtbxentrar {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE GERAL DO C.H.I.A.R.A
+   ========================================== */
+
+/* TABLETS */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+
+    * {
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* CONTEÚDO GERAL */
+    main {
+        padding: 20px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    /* LOGIN E ENTRAR */
+    .cardlogin {
+        width: 90%;
+        max-width: 408px;
+    }
+
+    .cardsentrar {
+        flex-wrap: wrap;
+        padding: 0 20px;
+    }
+
+    .cardentrar {
+        width: calc(50% - 15px);
+        height: auto;
+    }
+
+    /* CADASTROS */
+    .card-form1-cadastro,
+    .card-form-cadastrar {
+        width: 95%;
+        max-width: 100%;
+        margin: 25px auto;
+        height: auto;
+    }
+
+    .form1-cadastro,
+    .card-form-cadastrar .grid,
+    .grid-meu-perfil {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .form3-cadastro {
+        flex-wrap: wrap;
+    }
+
+    /* PAINEL DA INSTITUIÇÃO */
+    .menu-lateral-instituicao {
+        width: 190px;
+    }
+
+    main {
+        margin-left: 190px;
+        min-width: 0;
+    }
+
+    .itens-main,
+    .itens-main-animais {
+        margin-left: 0;
+        min-width: 0;
+        width: 100%;
+    }
+
+    .cards1-dashbord-instituicao,
+    .cards-pos-adocao-instituicao {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .card1-dashbord-instituicao {
+        width: calc(50% - 15px);
+        min-height: 130px;
+    }
+
+    .cuidado-dashbord-instituicao,
+    .animais-catalogados {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .cabecalho-animais-instituicao,
+    .formulario-animais-instituicao input {
+        width: 100%;
+    }
+
+    .card-animais-instituicao {
+        width: 100%;
+        height: auto;
+    }
+
+    /* PAINEL DO ADOTANTE */
+    .section-filtros,
+    .cards-instituicoes-adotantes,
+    .card-meu-pet,
+    .card-acompanhamento-pet,
+    .card-preciso-de-ajuda,
+    .linha-do-tempo,
+    .como-esta,
+    .historico-acompanhamento,
+    .proximos-compromissos,
+    .adicionar-registro,
+    .caderneta-do-pet,
+    .card-form-meu-perfil,
+    .suas-recompensas,
+    .meu-historico {
+        width: 100%;
+        height: auto;
+    }
+
+    .cards-cuidados-dia {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+
+    .cards-alertas-preventivos,
+    .cards-cuidando,
+    .cards-parceiros,
+    .cards-troque-pontos {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .card-cuidando,
+    .card-parceiro {
+        width: calc(50% - 15px);
+    }
+
+    .card-troque-pontos {
+        width: calc(33.33% - 15px);
+    }
+
+    /* TABELAS */
+    .tabelas-pedidos {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+}
+
+
+/* CELULARES */
+@media screen and (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    /* CABEÇALHO */
+    .cabecalho {
+        height: auto;
+        min-height: 65px;
+        margin-bottom: 25px;
+    }
+
+    .cabecalho .container {
+        width: 100%;
+        padding: 8px 12px;
+        gap: 8px;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .nav a {
+        font-size: 11px;
+    }
+
+    .btn-azul,
+    .btn-branco {
+        margin-left: 5px;
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    /* CONTEÚDO GERAL */
+    main {
+        width: 100%;
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    /* LOGIN */
+    .cardslogin {
+        width: 100%;
+        padding: 0 15px;
+        margin-bottom: 40px;
+    }
+
+    .cardlogin {
+        width: 100%;
+        max-width: 408px;
+        height: auto;
+        padding: 25px 20px;
+    }
+
+    .cardlogin h1 {
+        font-size: 21px;
+    }
+
+    .formulario {
+        width: 100%;
+    }
+
+    .segunda-linha-login {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* ENTRAR */
+    .cardsentrar {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 20px;
+    }
+
+    .cardentrar {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+    }
+
+    .txtbxentrar {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+        margin: 35px 15px 60px;
+    }
+
+    /* CADASTROS */
+    .txtcadastro-adotante {
+        width: 100%;
+        padding: 20px;
+        margin: 15px auto;
+    }
+
+    .card-form1-cadastro,
+    .card-form-cadastrar {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        padding: 20px 15px;
+        margin: 20px auto;
+    }
+
+    .form1-cadastro,
+    .card-form-cadastrar .grid,
+    .grid-meu-perfil {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .form3-cadastro {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .campo,
+    .campo-2-linhas,
+    .campo-2-linhas-cadastro-animais {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .campo input,
+    .campo select,
+    .campo-2-linhas input,
+    .campo-2-linhas-cadastro-animais input {
+        width: 100%;
+    }
+
+    .enviar-cadastro {
+        width: 100%;
+        min-width: 0;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    /* PAINEL DA INSTITUIÇÃO */
+    .body-instituicao {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu-lateral-instituicao {
+        position: relative;
+        width: 100%;
+        height: auto;
+        max-height: 250px;
+        overflow-y: auto;
+    }
+
+    .btns-menu-lateral {
+        padding: 15px;
+    }
+
+    .btn-azul-dashboard,
+    .btn-branco-dashboard {
+        margin: 5px;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    main {
+        margin-left: 0;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .itens-main,
+    .itens-main-animais {
+        width: 100%;
+        min-width: 0;
+        margin-left: 0;
+        padding: 0;
+    }
+
+    .cards1-dashbord-instituicao,
+    .cards-cuidado-continuo-instituicao,
+    .cards-pos-adocao-instituicao {
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .card1-dashbord-instituicao,
+    .card-cuidado-continuo-instituicao,
+    .card-pos-adocao-instituicao {
+        width: 100%;
+        height: auto;
+        min-height: 120px;
+    }
+
+    .cuidado-dashbord-instituicao,
+    .animais-catalogados {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .top-cuidado-dashboard {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .cabecalho-animais-instituicao,
+    .formulario-animais-instituicao input {
+        width: 100%;
+    }
+
+    .cabecalho-animais-instituicao {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cards-animais-catalogados {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card-animais-catalogados {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 15px 0;
+    }
+
+    .card-animais-instituicao {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .card-animais-instituicao img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+
+    .txtcard-animais-instituicao {
+        padding: 10px;
+    }
+
+    .btnscard-animais-instituicao {
+        margin: 10px 0;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .card-form-cadastrar {
+        margin-left: 0;
+    }
+
+    .card-form-cadastrar .campo {
+        margin: 10px 0;
+    }
+
+    .btns-switch {
+        flex-wrap: wrap;
+        margin-left: 0;
+        gap: 15px;
+    }
+
+    .btns-cadastrar-animal {
+        margin: 15px 0;
+        justify-content: center;
+    }
+
+    /* PAINEL DO ADOTANTE */
+    .section-filtros,
+    .pesquisa-filtros,
+    .cards-instituicoes-adotantes,
+    .card-instituicoes-adotantes,
+    .cards-animais-disponiveis,
+    .solicitacoes-inicio,
+    .card-solicitacoes-inicio,
+    .card-meu-pet,
+    .card-preciso-de-ajuda,
+    .card-acompanhamento-pet,
+    .linha-do-tempo,
+    .como-esta,
+    .historico-acompanhamento,
+    .proximos-compromissos,
+    .alerta-saude,
+    .adicionar-registro,
+    .caderneta-do-pet,
+    .card-form-meu-perfil,
+    .txt-baixo-meu-perfil,
+    .suas-recompensas,
+    .meu-historico {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .section-filtros {
+        padding: 15px;
+    }
+
+    .selects-filtros-adotantes {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .selects-filtros-adotantes .campo {
+        width: 100%;
+    }
+
+    .cards-instituicoes-adotantes,
+    .cards-animais-disponiveis {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card-instituicoes-adotantes {
+        padding: 20px;
+    }
+
+    .card-meu-pet,
+    .card-acompanhamento-pet {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .card-meu-pet img,
+    .card-acompanhamento-pet img {
+        width: 100%;
+        max-height: 220px;
+        object-fit: cover;
+        margin: 0;
+    }
+
+    .txts-meu-pet,
+    .txts-acompanhamento-pet {
+        width: 100%;
+        margin: 0;
+    }
+
+    .linha-1-meu-pet,
+    .linha-3-meu-pet {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .linha-5-meu-pet {
+        width: 100%;
+    }
+
+    .card-preciso-de-ajuda {
+        padding: 20px;
+    }
+
+    .card-preciso-de-ajuda a,
+    .card-preciso-de-ajuda .campo select {
+        width: 100%;
+    }
+
+    .cards-cuidados-dia {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .card-cuidados-dia {
+        width: 100%;
+        height: auto;
+        min-height: 130px;
+        padding: 20px;
+    }
+
+    .cards-alertas-preventivos,
+    .cards-cuidando,
+    .cards-parceiros,
+    .cards-troque-pontos,
+    .cards-profissionais-vinculados,
+    .cards-2-pos-adocao {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card-alertas-preventivos,
+    .card-cuidando,
+    .card-parceiro,
+    .card-troque-pontos,
+    .card-profissionais-vinculados,
+    .profissionais-vinculados,
+    .orientacoes-observacoes {
+        width: 100%;
+        height: auto;
+        min-height: 150px;
+        padding: 20px;
+    }
+
+    .fundo-icone-troque {
+        width: 100%;
+    }
+
+    .dir-suas-recompensas {
+        max-width: 100%;
+    }
+
+    .sup-suas-recompensas {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .card-notificacoes-adotante {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .linha-1-notificacao {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .linha-historico-acompanhamento {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .linhas-meu-historico {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .linhas-meu-historico h2 {
+        margin-left: 0;
+    }
+
+    .card-proximos-compromissos {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .dir2-proximos-compromissos {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .forms-adicionar-registro {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .linha-caderneta-pet {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .btns-como-esta {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btns-como-esta a,
+    .como-esta a {
+        width: 100%;
+        margin: 0;
+    }
+
+    .btn-voltar-pos-adocao {
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    .txts-acompanhamento-pet a {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    /* TABELAS */
+    .tabelas-pedidos {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .card-animais-adotados {
+        width: 100%;
+        height: auto;
+        overflow-x: auto;
+    }
+
+    /* RODAPÉ */
+    .rodape {
+        height: auto;
+        flex-direction: column;
+        padding: 25px 20px;
+    }
+
+    .rodape div {
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    .baixorodape {
+        padding: 15px;
+    }
 }
