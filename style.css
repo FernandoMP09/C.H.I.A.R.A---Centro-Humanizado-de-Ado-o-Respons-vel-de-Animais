@@ -4178,7 +4178,12 @@ td {
         padding: 15px;
     }
 }
-/* MENU LATERAL DESLIZANTE - CELULAR */
+
+/* MENU HAMBURGUER */
+.abrir-menu {
+    display: none;
+}
+
 @media screen and (max-width: 768px) {
 
     .abrir-menu {
@@ -4199,8 +4204,11 @@ td {
     .menu-lateral-instituicao {
         position: fixed;
         top: 0;
+        bottom: 0;
         left: 0;
         height: 100vh;
+        min-height: 100vh;
+        box-sizing: border-box;
         width: 270px;
         max-width: 85%;
         z-index: 1001;
@@ -4224,7 +4232,4 @@ td {
     .fundo-menu.menu-aberto {
         display: block;
     }
-}
-.abrir-menu {
-    display: none;
 }
