@@ -3786,6 +3786,10 @@ td {
         gap: 15px;
     }
 
+    .card-form-cadastrar {
+        box-sizing: border-box;
+    }
+
     .campo,
     .campo-2-linhas,
     .campo-2-linhas-cadastro-animais {
@@ -3844,6 +3848,60 @@ td {
         min-width: 0;
         margin-left: 0;
         padding: 0;
+    }
+
+    /* RESPONSIVIDADE - MINHAS SOLICITAÇÕES */
+
+    .solicitacoes-inicio {
+        width: 100%;
+    }
+
+    .cabecalho-solicitacoes-inicio {
+        margin-top: 8%;
+    }
+
+    .card-solicitacoes-inicio {
+        width: 95%;
+        height: auto;
+        box-sizing: border-box;
+        border-radius: 20px;
+    }
+
+    .linha-card-solicitacoes-inicio {
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        padding: 13px 10px;
+    }
+
+    .esq-card-solicitacoes-inicio,
+    .esq-card2-solicitacoes-inicio,
+    .esq-card3-solicitacoes-inicio {
+        margin-left: 0;
+        gap: 5px;
+        min-width: 0;
+    }
+
+    .dir-card-solicitacoes-inicio,
+    .dir-card2-solicitacoes-inicio,
+    .dir-card3-solicitacoes-inicio {
+        margin: 0;
+        flex-shrink: 0;
+    }
+
+    .dir-card-solicitacoes-inicio p,
+    .dir-card2-solicitacoes-inicio p,
+    .dir-card3-solicitacoes-inicio p {
+        width: auto;
+        max-width: 145px;
+        height: auto;
+        min-height: 35px;
+        box-sizing: border-box;
+        padding: 7px 10px;
+        margin: 0;
+        text-align: center;
+        font-size: 12px;
+        white-space: normal;
     }
 
     .cards1-dashbord-instituicao,
@@ -4015,6 +4073,13 @@ td {
     .linha-3-meu-pet {
         flex-wrap: wrap;
         gap: 10px;
+    }
+
+    .linha-1-meu-pet p {
+        width: auto;
+        padding: 8px 14px;
+        margin-left: 0;
+        white-space: nowrap;
     }
 
     .linha-5-meu-pet {
@@ -4231,5 +4296,218 @@ td {
 
     .fundo-menu.menu-aberto {
         display: block;
+    }
+
+    /* RESPONSIVIDADE - ALERTA DE SAÚDE */
+
+    .alerta-saude {
+        width: 90%;
+        height: auto;
+        min-height: 50px;
+        box-sizing: border-box;
+        padding: 12px 15px;
+        margin-top: 5%;
+        border-radius: 18px;
+    }
+
+    .alerta-saude p {
+        margin: 0;
+        line-height: 1.5;
+        overflow-wrap: break-word;
+    }
+
+    /* RESPONSIVIDADE - CADERNETA DO PET */
+
+    .caderneta-do-pet {
+        width: 90%;
+        height: auto;
+        box-sizing: border-box;
+        padding: 20px;
+        margin: 5% auto;
+        gap: 15px;
+        border-radius: 25px;
+    }
+
+    .linha-caderneta-pet {
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 10px 0;
+    }
+
+    .dir-linha-caderneta {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .linha-caderneta-pet h1 {
+        font-size: 15px;
+        overflow-wrap: break-word;
+    }
+
+    .linha-caderneta-pet p {
+        font-size: 13px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+        margin-bottom: 5px;
+    }
+
+    .esq-linha-caderneta {
+        width: auto;
+    }
+
+    .linha-caderneta-pet h2 {
+        width: auto;
+        min-width: 90px;
+        height: auto;
+        min-height: 22px;
+        padding: 3px 12px;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    /* RESPONSIVIDADE - ADICIONAR REGISTRO */
+
+    .adicionar-registro {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 20px;
+        height: auto;
+    }
+
+    .adicionar-registro .forms-adicionar-registro {
+        width: 100%;
+    }
+
+    .adicionar-registro .campo {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .adicionar-registro .campo input,
+    .adicionar-registro .campo select {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .adicionar-registro>a.btn-azul {
+        display: flex;
+        width: 100%;
+        max-width: 220px;
+        min-height: 48px;
+        box-sizing: border-box;
+        justify-content: center;
+        align-items: center;
+        padding: 12px;
+        margin-top: 15px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    /* RESPONSIVIDADE - PROFISSIONAIS VINCULADOS */
+
+    .cards-profissionais-vinculados {
+        flex-direction: column;
+        width: 90%;
+        gap: 15px;
+        margin: 5% auto;
+    }
+
+    .card-profissionais-vinculados {
+        width: 100%;
+        height: auto;
+        min-height: 130px;
+        box-sizing: border-box;
+        padding: 15px;
+        justify-content: flex-start;
+        gap: 12px;
+        border-radius: 20px;
+    }
+
+    .lado-esq-profissionais-vinculados {
+        margin-left: 0;
+        min-width: 0;
+        flex: 1;
+    }
+
+    .lado-esq-profissionais-vinculados h1 {
+        font-size: 16px;
+    }
+
+    .lado-esq-profissionais-vinculados p {
+        font-size: 13px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    .lado-esq-profissionais-vinculados a {
+        display: inline-flex;
+        width: auto;
+        max-width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        align-items: center;
+        padding: 10px 14px;
+        margin-left: 0;
+        white-space: nowrap;
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .card1-perfil-instituicao {
+        width: 90%;
+        height: auto;
+        box-sizing: border-box;
+        margin: 5% auto;
+        padding: 20px;
+        gap: 15px;
+        justify-content: flex-start;
+        border-radius: 20px;
+    }
+
+    .icone-perfil-instituicao {
+        flex-shrink: 0;
+    }
+
+    .icone-perfil-instituicao h1 {
+        font-size: 35px;
+        margin: 0;
+    }
+
+    .txt-card1-perfil-instituicao {
+        min-width: 0;
+    }
+
+    .txt-card1-perfil-instituicao h1 {
+        font-size: 18px;
+        overflow-wrap: break-word;
+    }
+
+    .txt-card1-perfil-instituicao p {
+        font-size: 13px;
+    }
+
+    .pt2-form-perfil-instituicao {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    .pt2-form-perfil-instituicao .campo,
+    .pt2-form-perfil-instituicao .campo-2-linhas {
+        width: 100%;
+        box-sizing: border-box;
+        margin-left: 0;
+    }
+
+    .pt2-form-perfil-instituicao input {
+        width: 100%;
+        box-sizing: border-box;
     }
 }
