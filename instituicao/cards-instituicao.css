@@ -1,0 +1,524 @@
+
+/* ==========================================
+   CARDS - PEDIDOS E AGENDAMENTOS
+   C.H.I.A.R.A
+   ========================================== */
+
+
+/* ESTRUTURA GERAL DAS PÁGINAS */
+
+.pagina-pedidos-instituicao main,
+.pagina-agendamentos-instituicao main {
+    box-sizing: border-box;
+    width: 84%;
+    margin-left: 16%;
+    min-width: 0;
+}
+
+.pagina-pedidos-instituicao .itens-main,
+.pagina-agendamentos-instituicao .itens-main {
+    width: 100%;
+    max-width: 1100px;
+    min-width: 0;
+    margin: 0 auto;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+
+.pagina-pedidos-instituicao .cabecalho-cadastrar-pedidos-instituicao,
+.pagina-agendamentos-instituicao .cabecalho-agendamentos-instituicao {
+    width: 100%;
+    margin: 10px 0 28px;
+}
+
+.pagina-pedidos-instituicao .cabecalho-cadastrar-pedidos-instituicao h1,
+.pagina-agendamentos-instituicao .cabecalho-agendamentos-instituicao h1 {
+    color: #263746;
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.pagina-pedidos-instituicao .cabecalho-cadastrar-pedidos-instituicao p,
+.pagina-agendamentos-instituicao .cabecalho-agendamentos-instituicao p {
+    color: #737C83;
+    font-size: 14px;
+}
+
+
+/* LISTAS DE CARDS */
+
+.lista-pedidos,
+.lista-agendamentos {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 18px;
+}
+
+
+/* ==========================================
+   CARDS DE PEDIDOS
+   ========================================== */
+
+.card-pedido {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 22px 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #EAE7E0;
+    border-radius: 22px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card-pedido:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+    transform: translateY(-2px);
+}
+
+.topo-card-pedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #F0EEEA;
+}
+
+.identificacao-pedido {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.icone-pedido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background-color: #FFF1EB;
+    font-size: 21px;
+}
+
+.rotulo-pedido {
+    display: block;
+    color: #899198;
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+
+.identificacao-pedido h2 {
+    color: #263746;
+    font-size: 17px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.status-pedido {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-pedido-concluido {
+    color: #36744B;
+    background-color: #E6F4E9;
+}
+
+.status-pedido-pendente {
+    color: #946A20;
+    background-color: #FFF2D8;
+}
+
+
+/* INFORMAÇÕES DO PEDIDO */
+
+.informacoes-pedido {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.info-pedido {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.info-pedido span {
+    color: #899198;
+    font-size: 12px;
+}
+
+.info-pedido strong {
+    color: #344451;
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* AÇÕES DO PEDIDO */
+
+.acoes-pedido {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid #F0EEEA;
+}
+
+.acao-pedido {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 39px;
+    box-sizing: border-box;
+    padding: 9px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.acao-pedido:hover {
+    transform: translateY(-1px);
+}
+
+.acao-ver-perfil {
+    color: #315D7D;
+    background-color: #EDF4F8;
+}
+
+.acao-ver-perfil:hover {
+    background-color: #DDEBF3;
+}
+
+.acao-aprovar {
+    color: #FFFFFF;
+    background-color: #4D9563;
+}
+
+.acao-aprovar:hover {
+    background-color: #3C7950;
+}
+
+.acao-recusar {
+    color: #B64D4D;
+    background-color: #FCEEEE;
+}
+
+.acao-recusar:hover {
+    background-color: #F8DEDE;
+}
+
+
+/* ==========================================
+   CARDS DE AGENDAMENTOS
+   ========================================== */
+
+.card-agendamento {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 22px 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #EAE7E0;
+    border-radius: 22px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card-agendamento:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+    transform: translateY(-2px);
+}
+
+.topo-card-agendamento {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #F0EEEA;
+}
+
+.identificacao-agendamento {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.icone-agendamento {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background-color: #EDF4F8;
+    font-size: 21px;
+}
+
+.rotulo-agendamento {
+    display: block;
+    color: #899198;
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+
+.identificacao-agendamento h2 {
+    color: #263746;
+    font-size: 17px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* STATUS DOS AGENDAMENTOS */
+
+.status-agendamento {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    max-width: 220px;
+    box-sizing: border-box;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.status-visita-agendada {
+    color: #36744B;
+    background-color: #E6F4E9;
+}
+
+.status-aguardando {
+    color: #946A20;
+    background-color: #FFF2D8;
+}
+
+.status-a-agendar {
+    color: #315D7D;
+    background-color: #EDF4F8;
+}
+
+
+/* INFORMAÇÕES DOS AGENDAMENTOS */
+
+.informacoes-agendamento {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.info-agendamento {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.info-agendamento span {
+    color: #899198;
+    font-size: 12px;
+}
+
+.info-agendamento strong {
+    color: #344451;
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================================
+   TABLETS
+   ========================================== */
+
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+
+    .pagina-pedidos-instituicao main,
+    .pagina-agendamentos-instituicao main {
+        width: calc(100% - 190px);
+        margin-left: 190px;
+        padding: 25px 20px;
+    }
+
+    .pagina-pedidos-instituicao .itens-main,
+    .pagina-agendamentos-instituicao .itens-main {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .card-pedido,
+    .card-agendamento {
+        padding: 20px;
+    }
+
+}
+
+
+/* ==========================================
+   CELULARES
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+
+    .pagina-pedidos-instituicao main,
+    .pagina-agendamentos-instituicao main {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px 15px;
+    }
+
+    .pagina-pedidos-instituicao .itens-main,
+    .pagina-agendamentos-instituicao .itens-main {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .pagina-pedidos-instituicao .cabecalho-cadastrar-pedidos-instituicao,
+    .pagina-agendamentos-instituicao .cabecalho-agendamentos-instituicao {
+        margin: 10px 0 22px;
+    }
+
+    .pagina-pedidos-instituicao .cabecalho-cadastrar-pedidos-instituicao h1,
+    .pagina-agendamentos-instituicao .cabecalho-agendamentos-instituicao h1 {
+        font-size: 22px;
+    }
+
+    .lista-pedidos,
+    .lista-agendamentos {
+        gap: 15px;
+    }
+
+    .card-pedido,
+    .card-agendamento {
+        padding: 18px;
+        border-radius: 18px;
+    }
+
+    .topo-card-pedido,
+    .topo-card-agendamento {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .icone-pedido,
+    .icone-agendamento {
+        width: 42px;
+        height: 42px;
+        border-radius: 13px;
+        font-size: 18px;
+    }
+
+    .identificacao-pedido h2,
+    .identificacao-agendamento h2 {
+        font-size: 15px;
+    }
+
+    .status-pedido,
+    .status-agendamento {
+        max-width: 145px;
+        white-space: normal;
+        font-size: 11px;
+        padding: 7px 10px;
+    }
+
+    .informacoes-pedido {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        padding: 17px 0;
+    }
+
+    .informacoes-agendamento {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        padding-top: 17px;
+    }
+
+    .info-pedido span,
+    .info-agendamento span {
+        font-size: 11px;
+    }
+
+    .info-pedido strong,
+    .info-agendamento strong {
+        font-size: 13px;
+    }
+
+    .acoes-pedido {
+        gap: 8px;
+    }
+
+    .acao-pedido {
+        flex: 1 1 auto;
+        min-height: 42px;
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* CELULARES PEQUENOS */
+
+@media screen and (max-width: 380px) {
+
+    .card-pedido,
+    .card-agendamento {
+        padding: 15px;
+    }
+
+    .topo-card-pedido,
+    .topo-card-agendamento {
+        flex-wrap: wrap;
+    }
+
+    .status-pedido,
+    .status-agendamento {
+        margin-left: 55px;
+        max-width: calc(100% - 55px);
+    }
+
+    .informacoes-pedido,
+    .informacoes-agendamento {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .acoes-pedido {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .acao-pedido {
+        width: 100%;
+    }
+
+}

@@ -1802,69 +1802,6 @@ main {
     margin-right: 20%;
     margin-top: 2%;
 }
-
-.tabelas-pedidos {
-    width: 90%;
-    border: none;
-    border: 1px solid black;
-    border-collapse: collapse;
-    border-spacing: 0;
-    border-radius: 35px;
-}
-
-.celula-titulo-tabela {
-    background-color: #ffbeaa;
-    ;
-}
-
-.celula-tabela {
-    width: 10%;
-    height: 60px;
-    background-color: #ffbeaa;
-    border: none;
-}
-
-.celula3-tabela {
-    width: 35%;
-    background-color: #ffbeaa;
-}
-
-th,
-td {
-    border: none;
-    padding: 15px;
-}
-
-.cabecalho-cadastrar-pedidos-instituicao {
-    margin-bottom: 3%;
-}
-
-.celula-titulo-tabela-sup-esq {
-    background-color: #ffbeaa;
-    border-top-left-radius: 35px;
-}
-
-.celula-tabela-inf-esq {
-    background-color: #ffbeaa;
-    border-bottom-left-radius: 35px;
-}
-
-.celula-titulo-tabela-sup-dir {
-    background-color: #ffbeaa;
-    border-top-right-radius: 35px;
-}
-
-.celula-tabela-inf-dir {
-    background-color: #ffbeaa;
-    border-bottom-right-radius: 35px;
-}
-
-.celula3-tabela-inf-dir {
-    width: 35%;
-    background-color: #ffbeaa;
-    border-bottom-right-radius: 35px;
-}
-
 .cabecalho-agendamentos-instituicao {
     margin-bottom: 3%;
 }
@@ -4510,4 +4447,46 @@ td {
         width: 100%;
         box-sizing: border-box;
     }
+}
+.tabela-pedidos {
+    width: 90%;
+    border: none;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tabela-pedidos th {
+    background-color: #244b8f;
+    color: #FFFFFF;
+    font-weight: 600;
+    padding: 18px 15px;
+    text-align: center;
+}
+
+.tabela-pedidos td {
+    background-color: #FFFFFF;
+    color: #525155;
+    padding: 16px 15px;
+    text-align: center;
+    border-bottom: 1px solid #E8EDF2;
+}
+
+.tabela-pedidos tr:last-child td {
+    border-bottom: none;
+}
+
+.tabela-pedidos .celula3-tabela,
+.tabela-pedidos .celula3-tabela-inf-dir {
+    width: 35%;
+}
+
+.tabela-pedidos .celula-titulo-tabela-sup-esq,
+.tabela-pedidos .celula-titulo-tabela-sup-dir,
+.tabela-pedidos .celula-tabela-inf-esq,
+.tabela-pedidos .celula-tabela-inf-dir {
+    border-radius: 0;
 }
